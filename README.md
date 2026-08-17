@@ -1,8 +1,8 @@
 # Desafío 4 - "Construyendo Tu Futuro"
 
-Este proyecto,  se enfoca en el diseño y  visualización de propiedades para alquiler y venta.
+Este proyecto,  se enfoca en el diseño y  visualización de propiedades para alquiler y venta distribuidos en las siguientes secciones:
 
-## Se resuelve
+
 
 ###  Páginas Web 
 - Creación de páginas para propiedades en alquiler y venta.
